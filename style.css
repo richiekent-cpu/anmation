@@ -1,0 +1,76 @@
+body{
+    margin: 0;
+}
+.animasi{
+    background-color: black;
+    height: 600px;
+    width: 100%;
+    background-image:url("MAX.png");
+    background-size: cover;
+}
+.animasi div{
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    background-color: white;
+    background-image:url("TWFNuggetPhase1StaticIdle.png");
+}
+.animasi div:nth-child(1){
+    top: 0%;
+    left: 10%;
+    animation: fall 10s infinite ease-in;
+}
+.animasi div:nth-child(2){
+    top: 0%;
+    left: 20%;
+    animation: fall 12s infinite ease-in;
+}
+.animasi div:nth-child(3){
+    top: 0%;
+    left: 30%;
+    animation: fall 13s infinite ease-in;
+}
+.animasi div:nth-child(4){
+    top: 0%;
+    left: 40%;
+    animation: fall 16s infinite ease-in;
+}
+.animasi div:nth-child(5){
+    top: 0%;
+    left: 50%;
+    animation: fall 20s infinite ease-in;
+}
+.animasi div:nth-child(6){
+    top: 0%;
+    left: 60%;
+    animation: fall 12s infinite ease-in;
+}
+.animasi div:nth-child(7){
+    top: 0%;
+    left: 70%;
+    animation: fall 21s infinite ease-in;
+}
+.animasi div:nth-child(8){
+    top: 0%;
+    left: 80%;
+    animation: fall 11s infinite ease-in;
+}
+.animasi div:nth-child(9){
+    top: 0%;
+    left: 90%;
+    animation: fall 17s infinite ease-in;
+}
+
+.animasi div:nth-child(10){
+    top: 0%;
+    left: 0%;
+    animation: fall 19s infinite ease-in;
+}
+@keyframes fall {
+    0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(600px);
+    }
+}
